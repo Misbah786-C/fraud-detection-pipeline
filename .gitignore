@@ -1,0 +1,29 @@
+# Secret keys — NEVER push to GitHub
+.env
+
+# Virtual environment
+venv/
+.venv/
+
+# Kaggle credentials
+.kaggle/
+
+# Data files
+data/raw/
+data/processed/
+*.csv
+*.zip
+
+# Python cache
+__pycache__/
+*.pyc
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+*.pbix
+
